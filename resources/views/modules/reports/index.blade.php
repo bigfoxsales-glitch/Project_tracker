@@ -1,0 +1,1 @@
+<x-layouts.app title="Reports | BigFox" header="Reports"><section class="rounded-lg border bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900"><p>Projects: {{ $projects->total() }}</p><p>Approved expenses: {{ number_format($expenses,2) }}</p></section></x-layouts.app>

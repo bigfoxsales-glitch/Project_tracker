@@ -1,0 +1,1 @@
+<x-layouts.app title="Edit Project | BigFox" header="Edit Project"><form method="POST" action="{{ route('projects.update',$project) }}" class="rounded-lg border bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">@method('PUT')@include('modules.projects._form')</form></x-layouts.app>

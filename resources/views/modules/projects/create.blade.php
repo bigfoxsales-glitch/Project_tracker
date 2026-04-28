@@ -1,0 +1,1 @@
+<x-layouts.app title="Create Project | BigFox" header="Create Project"><form method="POST" action="{{ route('projects.store') }}" class="rounded-lg border bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">@include('modules.projects._form')</form></x-layouts.app>

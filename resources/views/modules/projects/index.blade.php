@@ -1,0 +1,5 @@
+<x-layouts.app title="Projects | BigFox" header="Projects">
+    <div class="mb-4 flex justify-end"><a class="btn-primary" href="{{ route('projects.create') }}">New Project</a></div>
+    <div class="overflow-x-auto rounded-lg border bg-white dark:border-zinc-800 dark:bg-zinc-900"><table class="min-w-full text-sm"><thead><tr class="text-left"><th class="p-3">SO</th><th class="p-3">Project</th><th class="p-3">Customer</th><th class="p-3">Manager</th><th class="p-3">Status</th></tr></thead><tbody>@foreach($projects as $project)<tr class="border-t dark:border-zinc-800"><td class="p-3">{{ $project->sales_order_number }}</td><td class="p-3"><a class="font-semibold text-brand-700" href="{{ route('projects.show',$project) }}">{{ $project->title }}</a></td><td class="p-3">{{ $project->customer->name }}</td><td class="p-3">{{ $project->manager->name }}</td><td class="p-3">{{ $project->status }}</td></tr>@endforeach</tbody></table></div>
+    <div class="mt-4">{{ $projects->links() }}</div>
+</x-layouts.app>
